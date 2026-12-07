@@ -9,6 +9,9 @@ or on your machine. Payments and receipts can be checked by anyone, without trus
 Start at **[bsvkey.com](https://bsvkey.com)**, or see the on-chain transactions behind each
 product at **[proof.bsvkey.com](https://proof.bsvkey.com)**.
 
+BSVKey is listed under the Bitcoin SV ecosystem in Electric Capital's
+[Open Dev Data](https://github.com/electric-capital/open-dev-data/blob/master/migrations/2026-11-09T160100_add_bsvkey_project).
+
 ## Hosted apps
 
 | App | What it does |
